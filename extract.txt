@@ -1,0 +1,8 @@
+Extraction instructions for reproducing report.json:
+
+1. Open the assigned Daily Revenue chart page (do not save or commit the signed URL, tokens, or student email).
+2. Read the displayed Assignment ID (31f51ac1f385d67b866a9a08).
+3. With the Week dropdown set to "Week 1", click each date button D01 through D06 (or the corresponding bar) and record the exact whole-dollar integer displayed under "Dxx · USD".
+4. Switch the Week dropdown to "Week 2", click each date button D07 through D12, and record the exact whole-dollar integer displayed under "Dxx · USD".
+5. Write the JSON object with keys "assignment" and "values" (mapping D01..D12 to integers) into report.json.
+6. Commit report.json, README.md, and extract.txt together in a single commit, push to a public GitHub repository, and submit the permalink using the full 40-character commit SHA.
